@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1086530380305",
+    "project_id": "saludcaminofinal1",
+    "storage_bucket": "saludcaminofinal1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1086530380305:android:61805f7ebb2a44cc2b47b0",
+        "android_client_info": {
+          "package_name": "com.matiloko.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMpHtahbCHm5O-kaFk6UNotNtHtEf2Y4E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1086530380305:android:b21a9329945f484c2b47b0",
+        "android_client_info": {
+          "package_name": "com.matiloko.saliscamino"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMpHtahbCHm5O-kaFk6UNotNtHtEf2Y4E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
